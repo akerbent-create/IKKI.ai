@@ -1,0 +1,140 @@
+.referlinks {
+    font-size: smaller;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: rgb(45, 40, 67);
+    border: solid rgb(75, 81, 82) 5px;
+    
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  
+}
+
+ul li a:hover {
+  background-color: #1b06b7;
+}
+
+#bg {
+background-color: rgb(158, 181, 200);
+}
+
+#titel {
+    text-align: center;
+    color: #1b06b7;
+    
+}
+
+.tekst {
+  color: rgb(73, 83, 117);
+  a:link {
+    color: rgb(157, 48, 157);
+  }
+  a:visited {
+    color: rgb(221, 218, 56);
+  }
+  a:hover {
+    color: #200db3;
+  }
+}
+
+#introimage {
+  display: block;
+  margin: auto;
+  background-color: #a6d4db;
+  border-radius: 1000px;
+}
+
+.IKKI {
+  color: rgb(125, 16, 184);
+}
+
+.IKKI:hover {
+  color: rgb(167, 113, 180);
+}
+
+
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+  margin: auto;
+}
+
+th {
+   padding: 10px 5px;
+}
+
+td {
+  padding: 7px 100px 7px 5px;
+}
+
+.subtitle {
+  color: #5a406e;
+}
+
+#voornatabel {
+  background-color: rgba(198, 233, 255, 0.514);
+  animation-name: coolanimation;
+  animation-duration: 10s;
+  animation-iteration-count: infinite;
+}
+
+.boxmodel {
+  width: 500px;
+  border: 3px solid rgba(255, 0, 0, 0.502);
+  background-image: radial-gradient(red,rgb(92, 0, 0),rgb(41, 0, 0));
+  color: #ffffff;
+  padding: 40px;
+  margin: auto;
+  text-align: center;
+}
+
+.content {
+  text-align: center;
+  color: rgb(52, 74, 106);
+  border: 2px solid rgba(255, 0, 0, 0.608);
+  background-color: rgba(160, 42, 42, 0.227);
+  width: 400px;
+  margin: auto;
+  margin-bottom: 20px;
+}
+
+.gevolgentitel {
+  position: sticky;
+  top: 0;
+  background-color: rgb(158, 181, 200);
+}
+
+.lijstoprichters {
+  background-color: #3b347660;
+  color: #a6d4db;
+  padding: 20px;
+}
+
+#spookybrain {
+  width: 400px;
+  height: auto;
+  display: block;
+  margin: auto;
+}
+
+@keyframes coolanimation {
+  0%   {color: rgb(0, 76, 255);}
+  25%  {color: rgb(23, 146, 162);}
+  50%  {color: rgb(82, 48, 125);}
+  100% {color: rgb(123, 79, 219);}
+}
